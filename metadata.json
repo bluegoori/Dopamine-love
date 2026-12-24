@@ -1,0 +1,6 @@
+{
+  "name": "MY FAN ARCHIVE",
+  "description": "공연과 야구 직관을 한곳에 기록하는 개인용 팬 활동 아카이브",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
