@@ -4,7 +4,7 @@ import tailwindcss from '@tailwindcss/vite';
 import { VitePWA } from 'vite-plugin-pwa';
 
 export default defineConfig({
-  base: '/dopamine-love/',
+  base: '/Dopamine-love/',
   plugins: [
     react(),
     tailwindcss(),
@@ -12,15 +12,15 @@ export default defineConfig({
       registerType: 'autoUpdate',
       includeAssets: ['icon.svg', 'apple-touch-icon.png', 'pwa-192x192.png', 'pwa-512x512.png'],
       manifest: {
-        id: '/dopamine-love/',
+        id: '/Dopamine-love/',
         name: 'Dopamine-love',
         short_name: 'Dopamine',
         description: '좋아하는 공연과 야구 직관의 순간을 기록하는 나만의 아카이브',
         theme_color: '#0C0C0E',
         background_color: '#0C0C0E',
         display: 'standalone',
-        start_url: '/dopamine-love/',
-        scope: '/dopamine-love/',
+        start_url: '/Dopamine-love/',
+        scope: '/Dopamine-love/',
         icons: [
           { src: 'pwa-192x192.png', sizes: '192x192', type: 'image/png' },
           { src: 'pwa-512x512.png', sizes: '512x512', type: 'image/png' },
